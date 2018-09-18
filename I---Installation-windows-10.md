@@ -15,7 +15,7 @@ _Remarque : si vous êtes sur windows, suivre cette procédure. Sous linux, le s
   
 6. Cliquer sur la partition principal et sur formater puis suivant.  
   
-7. L'installation se fait. A la fin, la machine redémarre et des informations sont à fournier comme le pays, la langue, etc.  
+7. L'installation se fait. A la fin, la machine redémarre et des informations sont à fournir comme le pays, la langue, etc.  
   
 8. L'installation est terminée.
   
