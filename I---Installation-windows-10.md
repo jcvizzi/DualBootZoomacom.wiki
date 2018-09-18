@@ -1,5 +1,5 @@
-# 1ère partie : Installation de windows 10
 # Welcome to the DualBootZoomacom wiki!  
+# 1ère partie : Installation de windows 10  
   
 1. Sur le site de Microsoft, https://www.microsoft.com/fr-fr/software-download/windows10, pour windows, télécharger l'outil de création de support MediaCreationTool, https://go.microsoft.com/fwlink/?LinkId=691209
   
